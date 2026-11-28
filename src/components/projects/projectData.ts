@@ -43,12 +43,13 @@ export const PROJECTS: readonly Project[] = [
   },
   {
     label: 2,
-    header: "SignalForge — Security Operations Platform",
+    header: "SignalForge — Security Operations Dashboard",
     summary:
       "SIEM-inspired SOC dashboard on simulated telemetry: rule-based alerts, incidents, threat hunting and MITRE ATT&CK-mapped IP views, with a documented security review.",
     subHeader:
       "Full-stack project: a real-time, SIEM-inspired Security Operations Center (SOC) dashboard on simulated telemetry. Streams generated security events that use documentation-range IP addresses only, so no real host is shown as an attacker, with animated attack maps, analytics, incident management, detection rules, threat hunting, MITRE ATT&CK mapping and AI-assisted analysis. Role-based access and a documented security review. The public demo is read-only.",
     img: signalForge,
+    imgAlt: "SignalForge SOC dashboard with a live event stream and charts on simulated telemetry",
     skills: [
       "Angular",
       "TypeScript",
